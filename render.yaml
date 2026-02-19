@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: feishu-bot-server
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app_sdk:app
+    envVars:
+      - key: FEISHU_APP_ID
+        value: cli_a91c51eafeb8dcc7
+      - key: FEISHU_APP_SECRET
+        value: KJ1T1Jinb3HzhsYvXDl78dPP3453Txsd

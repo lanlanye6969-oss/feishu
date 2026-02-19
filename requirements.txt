@@ -1,0 +1,8 @@
+flask==3.0.0
+flask-cors==4.0.0
+requests==2.31.0
+coze-coding-dev-sdk==0.5.9
+coze-coding-utils==0.2.4
+coze-workload-identity==0.1.4
+langchain-core==1.0.2
+gunicorn==21.2.0
